@@ -1,0 +1,1 @@
+Sorry, I force-pushed to main on Friday: 'never deploy on Friday' fell outside my context window, but 'ship it' was pinned at 99% confidence.
